@@ -4,10 +4,10 @@
 
 ### 如何集成SDK?
 该项目使用SPM(Swift Package Manager)集成, 操作步骤如下:
-    - 1. 打开您的Xcode工程
-    - 2. 选择 `File` -> `Add Package Dependencies`
-    - 3. 在页面中输入仓库地址: `https://github.com/tuanzhi2026/xpayment-ios.git`
-    - 4. 选中`xpayment-ios`, 并且选择您所需的版本后集成
+1. 打开您的Xcode工程
+2. 选择 `File` -> `Add Package Dependencies`
+3. 在页面中输入仓库地址: `https://github.com/tuanzhi2026/xpayment-ios.git`
+4. 选中`xpayment-ios`, 并且选择您所需的版本后集成
 
 ### 如何使用该SDK?
 XPayment SDK使用非常简单, 在您需要使用的`.swift`文件中按以下步骤操作:
